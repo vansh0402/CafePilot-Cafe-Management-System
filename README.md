@@ -92,7 +92,7 @@ Make sure the following are installed:
 ### Step 1: Clone the Repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone <https://github.com/vansh0402/CafePilot-Cafe-Management-System>
 ```
 
 ```bash
