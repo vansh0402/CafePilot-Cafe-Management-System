@@ -1,0 +1,6 @@
+mysql-connector-python
+pandas
+plotly
+protobuf<6
+python-dotenv
+streamlit==1.45.0
